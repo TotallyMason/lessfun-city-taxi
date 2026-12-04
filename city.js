@@ -1,2 +1,1 @@
-/* placeholder until we copy the current project files */
-console.log('lessfun-city-taxi placeholder');
+PLACEHOLDER_DO_NOT_USE
